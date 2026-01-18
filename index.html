@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment Two</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- top header start -->
+
+    <header class="bg-[#1a0b2e] py-4 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex justify-between items-center">
+          <div class="">
+            <h1 class="text-2xl text-white">
+              Tech<span
+                class="font-bold bg-clip-text text-transparent bg-[linear-gradient(35deg,#F7E93F_7%,#FB09B4_60%,#9100F8_123%)]"
+                >Wave</span
+              >
+            </h1>
+          </div>
+          <nav>
+            <ul class="md:flex justify-between items-center gap-10 hidden">
+              <li><a href="#" class="text-white">About</a></li>
+              <li><a href="#" class="text-white">Episodes</a></li>
+              <li><a href="#" class="text-white">Host</a></li>
+            </ul>
+          </nav>
+          <div class="flex items-center">
+            <div class="md:hidden">
+              <i class="fa-solid fa-bars text-white text-2xl cursor-pointer"></i>
+            </div>
+            <button
+              class="commonbtn text-white py-3 px-10 rounded-full hidden md:flex items-center gap-3"> Subscribe <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- top header end -->
+  </body>
+</html>
